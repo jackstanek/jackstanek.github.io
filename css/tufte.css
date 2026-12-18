@@ -339,24 +339,14 @@ main a:hover {
     text-underline-offset: 0.15em;
 }
 
-/* Adds dark mode */
+/* Dark-mode navigation */
 @media (prefers-color-scheme: dark) {
-    body {
-        background-color: #151515;
-        color: #ddd;
-    }
-
     nav {
         background-color: #7B517B;
     }
 
     nav > a.navlink {
         color: #ddd;
-    }
-
-    main a:hover {
-        color: #fff;
-        text-underline-offset: 0.15em;
     }
 }
 
